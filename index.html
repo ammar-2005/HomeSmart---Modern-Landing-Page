@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="src/output.css">
+    <title>HomeSmart</title>
+</head>
+<body class="bg-white dark:bg-neutral-800 max-w-500 mx-auto text-neutral-900 dark:text-neutral-200 ">
+    <!-- navbar -->
+    <nav class="mx-auto p-4 bg-amber-400">
+         <div class="container mx-auto flex items-center justify-between">
+            <a href="#" aria-label="go to homepage" class="focus:outline-none focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offset-4 ring-offset-amber-400 lg:absolute lg:left-1/2 lg:-translate-x-1/2 lg:top-9 z-50 hover:opacity-75 transition-opacity"> <img src="img/logo.svg" width="200" alt="" class="w-40 md:w-64 lg:w-72  "></a>
+
+            <button id="menu" class="
+            lg:hidden 
+            focus:outline-none  focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offset-4 ring-offset-amber-400
+            text-neutral-900
+            hover:text-neutral-600
+            transition-colors" aria-expanded="false" 
+            aria-label="Open Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 h-8 w-8">
+                 <path stroke-linecap="round" stroke-linejoin="round"                 d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+</svg>
+
+            </button>
+            <div role="menubar" class=" 
+            hidden
+            z-40
+            
+            flex-col
+            gap-4
+            absolute
+            right-0
+            left-0
+            top-16
+            bg-amber-400 
+            shadow-xl 
+            text-center
+            text-lg
+            p-6
+            items-center
+            lg:flex
+            lg:flex-row
+            lg:static
+            lg:shadow-none
+            lg:justify-between 
+            lg:w-full">
+                <a role="menuitem" class="
+                 py-1 px-6 dark:text-neutral-900 focus:outline-none  focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offset-4 ring-offset-amber-400
+            text-neutral-900
+            hover:text-neutral-600
+            transition-colors" href="#">Home</a>
+                <a role="menuitem" class="
+                 py-1 px-6 dark:text-neutral-900 focus:outline-none  focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offset-4 ring-offset-amber-400
+            text-neutral-900
+            hover:text-neutral-600
+            transition-colors lg:mr-auto" href="#">Contact</a>
+                <a role="menuitem" class="
+                 py-1 px-6 dark:text-neutral-900 focus:outline-none  focus-visible:ring-4 ring-neutral-900 rounded-sm ring-offset-4 ring-offset-amber-400
+            text-neutral-900
+            hover:text-neutral-600
+            transition-colors" href="#">Login</a>
+
+                <a role="menuitem" class="
+                 py-2 px-6 bg-teal-900  text-white focus:outline-none shadow-xl  hover:shadow-none focus-visible:ring-4 ring-neutral-900 rounded-md ring-offset-4 ring-offset-amber-400
+           
+            hover:text-neutral-600
+            transition-shadow" href="#">sign up</a>
+              
+            </div>
+
+         </div>
+    </nav>
+    <!-- header  -->
+     <header class="relative pt-16 md:pt-24 lg:pt-48" >
+        <div class="
+          absolute
+          inset-0
+          bottom-8
+          md:bottom-24
+          xl:bottom-32
+          -z-10
+          bg-gradient-to-b
+          from-amber-400
+          to-amber-600"></div>
+         <div class="container mx-auto grid grid-rows-1 place-items-end px-2">
+            <img src="img/couch.png" class="
+            row-start-1
+            row-end-2
+            col-start-1
+            col-end-2
+            mx-auto "  alt="couch">
+            <img src="img/app.svg" class="
+            row-start-1
+            row-end-2
+            col-start-1
+            col-end-2
+            mx-auto
+            w-40 
+            sm:w-52
+            md:w-64
+            lg:w-72" alt="app">
+         </div>
+     </header>
+     <!-- section card -->
+      <main class="
+      grid
+      gap-12
+      sm:gap-16
+      md:gap-24
+      lg:gap-32
+       px-8
+       overflow-hidden">
+       <!-- icon download -->
+       <a href="#" class="
+        py-2 
+        px-6
+         bg-amber-400
+          dark:text-neutral-900
+        mx-auto 
+        my-12 
+        flex 
+        gap-2 
+        focus:outline-none 
+        shadow-xl 
+         hover:shadow-none
+         transition-shadow 
+         focus-visible:ring-4
+          ring-neutral-900 
+          rounded-md 
+          ring-offset-4
+           ring-offset-white
+           dark:ring-offset-neutral-800
+           dark:ring-amber-400
+        "
+        >
+
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+                class="size-6 h-8 w-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+        <span>Download the App</span>
+       </a>
+       <!-- all icon -->
+        <section aria-labelledby="qualities" class="relative" >
+            <img src="img/dots.svg" class="
+            hidden
+            lg:block
+            absolute 
+            top-1/2
+            -translate-y-1/2
+            -left-24
+            xl:-left-72" alt="" aria-hidden="true">
+            <img src="img/dots.svg" class="
+            hidden
+            lg:block
+            absolute 
+            top-1/2
+            -translate-y-1/2
+            -right-24
+            xl:-right-72" alt="" aria-hidden="true">
+             <h2 id="qulities" class="sr-only">
+                Qur Qualities
+             </h2>
+             <div class="container
+                 mx-auto
+                 max-w-5xl
+                 flex
+                 gap-12
+                 flex-wrap
+                 items-start
+                 justify-center
+                 md:justify-between ">
+                <!-- card-1 -->
+                <div class="grid
+                justify-items-center
+                text-center
+                md:flex-1">
+                   <div class="
+                   rounded-full
+                   border-8
+                     border-amber-400
+                     p-4 ">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 h-16 w-16">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0Z" />
+</svg>
+
+                   </div> 
+                   <h3 class="text-3xl font-bold">Safe</h3>
+                   <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Delectus, quaerat.</p>
+                </div>
+                <!-- card-2 -->
+                <div class="grid
+                justify-items-center
+                text-center
+                md:flex-1">
+                   <div class="
+                   rounded-full
+                   border-8
+                     border-amber-400
+                     p-4 ">
+                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 h-16 w-16">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" />
+</svg>
+
+
+                   </div> 
+                   <h3 class="text-3xl font-bold">Efficient</h3>
+                   <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Delectus, quaerat.</p>
+                </div>
+                <!-- card-3 -->
+                <div class="grid
+                justify-items-center
+                text-center
+                md:flex-1">
+                   <div class="
+                   rounded-full
+                   border-8
+                     border-amber-400
+                     p-4 ">
+                   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 h-16 w-16 h-16">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+</svg>
+
+                   </div> 
+                   <h3 class="text-3xl font-bold">Proven</h3>
+                   <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Delectus, quaerat.</p>
+                </div>
+             </div>
+
+        </section>
+        <!-- section partner  -->
+         <section aria-labelledby="partners" class="
+         text-center grid gap-8
+         place-items-center">
+         <!-- hiding -->
+         <div class="grid gap-4">
+            <h2 id="partners" class="text-4xl font-bold text-amber-400">Qur partners</h2>
+            <p class="w-full max-w-lg ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque incidunt quos reprehenderit? Id aut officiis dolore necessitatibus iure repellendus doloribus.</p>
+         </div>
+         <!-- img -->
+          <div class="flex
+           flex-wrap
+           justify-center 
+           gap-8
+           md:gap-x-16
+           max-w-2x1
+           mx-auto">
+           <!-- img-1 -->
+            <div class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md">
+                <img src="img/partner1.svg" alt="" class=" h-16 w16 ">
+            </div>
+           <!-- img-2 -->
+            <div class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md">
+                <img src="img/partner2.svg" alt="" class=" h-16 w16 ">
+            </div>
+           <!-- img-3 -->
+            <div class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md">
+                <img src="img/partner3.svg" alt="" class=" h-16 w16 ">
+            </div>
+           <!-- img-4 -->
+            <div class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md">
+                <img src="img/partner4.svg" alt="" class=" h-16 w16 ">
+            </div>
+           <!-- img-5 -->
+            <div class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md">
+                <img src="img/partner5.svg" alt="" class=" h-16 w16 ">
+            </div>
+           <!-- img-6 -->
+            <div class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md">
+                <img src="img/partner6.svg" alt="" class=" h-16 w16 ">
+            </div>
+           <!-- img-7 -->
+            <div class="p-4 bg-white dark:bg-neutral-600 shadow-md dark:shadow-xl rounded-md">
+                <img src="img/partner7.svg" alt="" class=" h-16 w16 ">
+            </div>
+        </div>
+
+         </section>
+        <!-- section CTA home -->
+        <section aria-labelledby="home" class="relative">
+  <div class="flex flex-wrap-reverse items-center justify-center lg:justify-between gap-8">
+    
+    <div class="flex flex-col gap-6 items-start max-w-md">
+      <h2 id="home" class="text-4xl font-bold">
+        Relax, you're home!
+      </h2>
+      <p class="text-neutral-600 dark:text-neutral-400 max-w-md">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque incidunt quos reprehenderit? Id aut officiis dolore necessitatibus iure repellendus doloribus.
+      </p>
+      
+      <a href="#" class="
+        py-2 px-6 bg-amber-400 text-neutral-900
+        flex gap-2 items-center
+        focus:outline-none shadow-xl hover:shadow-none
+        transition-all focus-visible:ring-4 ring-neutral-900 
+        rounded-md ring-offset-4 ring-offset-white
+        dark:ring-offset-neutral-800 dark:ring-amber-400">
+        Download the App
+      </a>
+    </div>
+
+    <div class="flex-1 max-w-xl">
+      <img src="img/table.png" alt="Table with plant" class="w-full h-auto">
+    </div>
+    <!-- color for the img -->
+     <div class="
+      absolute
+      -bottom-6
+      -right-32
+      -z-10
+      aspect-square
+      md:border-8
+      border-amber-400
+      rounded-full
+      md:w-64
+      lg:w-96
+      xl:max-w-lg"></div>
+
+     <div class="
+     bg-teal-900
+    h-24
+     -mx-8
+     mt-12
+     xl:h-48
+     xl:absolute
+     xl:mt-0
+     -bottom-8
+     w-screen
+     -z-10"></div>
+  </div>
+</section>
+<!-- section form  -->
+      </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
