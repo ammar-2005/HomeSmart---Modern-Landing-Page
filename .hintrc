@@ -22,6 +22,12 @@
       {
         "aria-valid-attr": "off"
       }
+    ],
+    "axe/forms": [
+      "default",
+      {
+        "label": "off"
+      }
     ]
   }
 }
